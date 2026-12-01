@@ -1,3 +1,22 @@
+# shadPS4 Canary #22
+
+Built from [main@8317cf44e](https://github.com/shadps4-emu/shadPS4/commit/8317cf44e0ac0a8f2bcde36f369ede568a1bc5a1) with these pull requests:
+
+| Pull Request | Commit | Title | Author | Merged? |
+|----|----|----|----|----|
+| [#5190](https://github.com/shadps4-emu/shadPS4/pull/5190) | [`ba622f00b`](https://github.com/shadps4-emu/shadPS4/pull/5190/commits/ba622f00bb2c3ff5e69eaaf40ee69f703c09f620) | video_core / renderer_vulkan: PM4 packet improvements and draw predication | [mavethee](https://github.com/mavethee) | No (conflicts with main) |
+| [#5548](https://github.com/shadps4-emu/shadPS4/pull/5548) | [`ebae214dc`](https://github.com/shadps4-emu/shadPS4/pull/5548/commits/ebae214dc6cf6ccc7adc3c2d1799daa21026df24) | cpu_patches: rewrite FS overrides to GS in place on Linux and FreeBSD | [mavethee](https://github.com/mavethee) | Yes |
+| [#5700](https://github.com/shadps4-emu/shadPS4/pull/5700) | [`f2da8c687`](https://github.com/shadps4-emu/shadPS4/pull/5700/commits/f2da8c68779d4b58149eebb29c804c4545337c30) | kernel: Make sceKernelWaitEventFlag block in an alertable wait | [RikuKH3](https://github.com/RikuKH3) | Yes |
+| [#5713](https://github.com/shadps4-emu/shadPS4/pull/5713) | [`1fbc0a6ab`](https://github.com/shadps4-emu/shadPS4/pull/5713/commits/1fbc0a6abb760a1e94110a207bee64b769d46201) | shader_recompiler: DS_ORDERED_COUNT | [baggins183](https://github.com/baggins183) | Yes |
+| [#5738](https://github.com/shadps4-emu/shadPS4/pull/5738) | [`baaf6a387`](https://github.com/shadps4-emu/shadPS4/pull/5738/commits/baaf6a38725c3de16cdfb40f77041e1f8d21856d) | shader_recompiler: Support off-chip and DYNAMIC_HS tessellation | [vjt](https://github.com/vjt) | Yes |
+| [#5739](https://github.com/shadps4-emu/shadPS4/pull/5739) | [`98505c369`](https://github.com/shadps4-emu/shadPS4/pull/5739/commits/98505c3694c23ed595aee58016d3974844a414d3) | shader_recompiler: Keep image address operands alive with a no-op | [vjt](https://github.com/vjt) | Yes |
+| [#5768](https://github.com/shadps4-emu/shadPS4/pull/5768) | [`6204747a1`](https://github.com/shadps4-emu/shadPS4/pull/5768/commits/6204747a11cdb65064bc173c118ec0bafd65dda1) | shader_recompiler: Do 32_32 image atomics on an R64ui view | [vjt](https://github.com/vjt) | Yes |
+
+
+End of merge log. The original README.md follows.
+
+-----
+
 <!--
 SPDX-FileCopyrightText: 2026 shadPS4 Emulator Project
 SPDX-License-Identifier: GPL-2.0-or-later
