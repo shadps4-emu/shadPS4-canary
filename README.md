@@ -1,3 +1,31 @@
+# shadPS4 Canary #32
+
+Built from [main@547a7f549](https://github.com/shadps4-emu/shadPS4/commit/547a7f5494832680ed740ac4f77ca16f0c7d0ba7) with these pull requests:
+
+| Pull Request | Commit | Title | Author | Merged? |
+|----|----|----|----|----|
+| [#5548](https://github.com/shadps4-emu/shadPS4/pull/5548) | [`ebae214dc`](https://github.com/shadps4-emu/shadPS4/pull/5548/commits/ebae214dc6cf6ccc7adc3c2d1799daa21026df24) | cpu_patches: rewrite FS overrides to GS in place on Linux and FreeBSD | [mavethee](https://github.com/mavethee) | Yes |
+| [#5582](https://github.com/shadps4-emu/shadPS4/pull/5582) | [`89029beb8`](https://github.com/shadps4-emu/shadPS4/pull/5582/commits/89029beb859607ea8f234b74824a8a514ac12524) | video_core: Implement hardware occlusion queries | [mavethee](https://github.com/mavethee) | No (conflicts with main) |
+| [#5584](https://github.com/shadps4-emu/shadPS4/pull/5584) | [`6c6ff65a6`](https://github.com/shadps4-emu/shadPS4/pull/5584/commits/6c6ff65a6327ebba34f995f4dbe42f11a0b477b6) | shader_recompiler: Support general scalar operands in copy shader parser | [mavethee](https://github.com/mavethee) | Yes |
+| [#5585](https://github.com/shadps4-emu/shadPS4/pull/5585) | [`8b79cd74e`](https://github.com/shadps4-emu/shadPS4/pull/5585/commits/8b79cd74ef033360ca001979b0e7acd9267310fc) | video_core / renderer_vulkan: Implement PM4 and draw/compute predication | [mavethee](https://github.com/mavethee) | No (conflicts with main) |
+| [#5700](https://github.com/shadps4-emu/shadPS4/pull/5700) | [`f2da8c687`](https://github.com/shadps4-emu/shadPS4/pull/5700/commits/f2da8c68779d4b58149eebb29c804c4545337c30) | kernel: Make sceKernelWaitEventFlag block in an alertable wait | [RikuKH3](https://github.com/RikuKH3) | Yes |
+| [#5709](https://github.com/shadps4-emu/shadPS4/pull/5709) | [`ed94aca98`](https://github.com/shadps4-emu/shadPS4/pull/5709/commits/ed94aca98fa06c2ee1f4b456ea60b76c3ba31f83) | kernel: Fix timeout handling and overflow in CountingSemaphore on macOS | [mavethee](https://github.com/mavethee) | Yes |
+| [#5738](https://github.com/shadps4-emu/shadPS4/pull/5738) | [`baaf6a387`](https://github.com/shadps4-emu/shadPS4/pull/5738/commits/baaf6a38725c3de16cdfb40f77041e1f8d21856d) | shader_recompiler: Support off-chip and DYNAMIC_HS tessellation | [vjt](https://github.com/vjt) | Yes |
+| [#5739](https://github.com/shadps4-emu/shadPS4/pull/5739) | [`98505c369`](https://github.com/shadps4-emu/shadPS4/pull/5739/commits/98505c3694c23ed595aee58016d3974844a414d3) | shader_recompiler: Keep image address operands alive with a no-op | [vjt](https://github.com/vjt) | Yes |
+| [#5768](https://github.com/shadps4-emu/shadPS4/pull/5768) | [`6204747a1`](https://github.com/shadps4-emu/shadPS4/pull/5768/commits/6204747a11cdb65064bc173c118ec0bafd65dda1) | shader_recompiler: Do 32_32 image atomics on an R64ui view | [vjt](https://github.com/vjt) | Yes |
+| [#5770](https://github.com/shadps4-emu/shadPS4/pull/5770) | [`14ee63e3d`](https://github.com/shadps4-emu/shadPS4/pull/5770/commits/14ee63e3db98852d2ea3f9d4a9bbf86254073473) | renderer_vulkan: Add a size limit for read-only unbounded buffers | [vjt](https://github.com/vjt) | Yes |
+| [#5798](https://github.com/shadps4-emu/shadPS4/pull/5798) | [`de70442be`](https://github.com/shadps4-emu/shadPS4/pull/5798/commits/de70442bec7981eed87e9265ad35642b82f2c6a3) | texture_cache: Upload a stencil plane written through a buffer | [vjt](https://github.com/vjt) | No (conflicts with main) |
+| [#5800](https://github.com/shadps4-emu/shadPS4/pull/5800) | [`b2b16cefe`](https://github.com/shadps4-emu/shadPS4/pull/5800/commits/b2b16cefe287852399e66f6963e7af368024d2bf) | Make pthread_attr_getaffinity_np return a more accurate cpu mask | [kalaposfos13](https://github.com/kalaposfos13) | Yes |
+| [#5801](https://github.com/shadps4-emu/shadPS4/pull/5801) | [`2d39da063`](https://github.com/shadps4-emu/shadPS4/pull/5801/commits/2d39da063d77685ca8bbb6a48b6d3cbd27663aa0) | texture_cache: Keep a meta clear when another image takes the surface | [vjt](https://github.com/vjt) | Yes |
+| [#5804](https://github.com/shadps4-emu/shadPS4/pull/5804) | [`dcdd7f313`](https://github.com/shadps4-emu/shadPS4/pull/5804/commits/dcdd7f3132aa70613accdc6575ad99c7e9d72325) | shader_recompiler: Read fragment LDS stores across the quad | [vjt](https://github.com/vjt) | Yes |
+| [#5805](https://github.com/shadps4-emu/shadPS4/pull/5805) | [`57feda4cc`](https://github.com/shadps4-emu/shadPS4/pull/5805/commits/57feda4cc175030f35fd9869c2b58822fb4f2326) | shader_recompiler: Accept a sample offset that is not a bitcast | [vjt](https://github.com/vjt) | Yes |
+| [#5815](https://github.com/shadps4-emu/shadPS4/pull/5815) | [`0796ca101`](https://github.com/shadps4-emu/shadPS4/pull/5815/commits/0796ca101ab92ba31ff0ac076d220ba161ffd6b2) | texture_cache: Leave the mip levels below min_lod and base_level out of a sampled image | [vjt](https://github.com/vjt) | Yes |
+
+
+End of merge log. The original README.md follows.
+
+-----
+
 <!--
 SPDX-FileCopyrightText: 2026 shadPS4 Emulator Project
 SPDX-License-Identifier: GPL-2.0-or-later
