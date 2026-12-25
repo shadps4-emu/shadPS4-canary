@@ -1,3 +1,37 @@
+# shadPS4 Canary #39
+
+Built from [main@b485cad3d](https://github.com/shadps4-emu/shadPS4/commit/b485cad3dd86951fae0f336c22655fc5d8cfd539) with these pull requests:
+
+| Pull Request | Commit | Title | Author | Merged? |
+|----|----|----|----|----|
+| [#5548](https://github.com/shadps4-emu/shadPS4/pull/5548) | [`bd77dfb50`](https://github.com/shadps4-emu/shadPS4/pull/5548/commits/bd77dfb5075d9c8cff309d470638af22247ee023) | cpu_patches: rewrite FS overrides to GS in place on Linux and FreeBSD | [mavethee](https://github.com/mavethee) | Yes |
+| [#5582](https://github.com/shadps4-emu/shadPS4/pull/5582) | [`89029beb8`](https://github.com/shadps4-emu/shadPS4/pull/5582/commits/89029beb859607ea8f234b74824a8a514ac12524) | video_core: Implement hardware occlusion queries | [mavethee](https://github.com/mavethee) | No (conflicts with main) |
+| [#5584](https://github.com/shadps4-emu/shadPS4/pull/5584) | [`ea0985fd6`](https://github.com/shadps4-emu/shadPS4/pull/5584/commits/ea0985fd677791eee2f666e54c7b2d11d9b52a75) | shader_recompiler: Support general scalar operands in copy shader parser | [mavethee](https://github.com/mavethee) | Yes |
+| [#5585](https://github.com/shadps4-emu/shadPS4/pull/5585) | [`8b79cd74e`](https://github.com/shadps4-emu/shadPS4/pull/5585/commits/8b79cd74ef033360ca001979b0e7acd9267310fc) | video_core / renderer_vulkan: Implement PM4 and draw/compute predication | [mavethee](https://github.com/mavethee) | No (conflicts with main) |
+| [#5652](https://github.com/shadps4-emu/shadPS4/pull/5652) | [`4a23cc4bf`](https://github.com/shadps4-emu/shadPS4/pull/5652/commits/4a23cc4bfd644c35b7cfbbbf3abfc8d3c6efe997) | vulkan: Combine pending transitions for identical image subresources | [w1naenator](https://github.com/w1naenator) | Yes |
+| [#5700](https://github.com/shadps4-emu/shadPS4/pull/5700) | [`f2da8c687`](https://github.com/shadps4-emu/shadPS4/pull/5700/commits/f2da8c68779d4b58149eebb29c804c4545337c30) | kernel: Make sceKernelWaitEventFlag block in an alertable wait | [RikuKH3](https://github.com/RikuKH3) | Yes |
+| [#5709](https://github.com/shadps4-emu/shadPS4/pull/5709) | [`e84161794`](https://github.com/shadps4-emu/shadPS4/pull/5709/commits/e8416179451739994d3fa231b65dbe72f7fc6a7c) | kernel: Fix timeout handling and overflow in CountingSemaphore on macOS | [mavethee](https://github.com/mavethee) | Yes |
+| [#5738](https://github.com/shadps4-emu/shadPS4/pull/5738) | [`baaf6a387`](https://github.com/shadps4-emu/shadPS4/pull/5738/commits/baaf6a38725c3de16cdfb40f77041e1f8d21856d) | shader_recompiler: Support off-chip and DYNAMIC_HS tessellation | [vjt](https://github.com/vjt) | Yes |
+| [#5739](https://github.com/shadps4-emu/shadPS4/pull/5739) | [`98505c369`](https://github.com/shadps4-emu/shadPS4/pull/5739/commits/98505c3694c23ed595aee58016d3974844a414d3) | shader_recompiler: Keep image address operands alive with a no-op | [vjt](https://github.com/vjt) | Yes |
+| [#5768](https://github.com/shadps4-emu/shadPS4/pull/5768) | [`6204747a1`](https://github.com/shadps4-emu/shadPS4/pull/5768/commits/6204747a11cdb65064bc173c118ec0bafd65dda1) | shader_recompiler: Do 32_32 image atomics on an R64ui view | [vjt](https://github.com/vjt) | Yes |
+| [#5770](https://github.com/shadps4-emu/shadPS4/pull/5770) | [`14ee63e3d`](https://github.com/shadps4-emu/shadPS4/pull/5770/commits/14ee63e3db98852d2ea3f9d4a9bbf86254073473) | renderer_vulkan: Add a size limit for read-only unbounded buffers | [vjt](https://github.com/vjt) | Yes |
+| [#5798](https://github.com/shadps4-emu/shadPS4/pull/5798) | [`de70442be`](https://github.com/shadps4-emu/shadPS4/pull/5798/commits/de70442bec7981eed87e9265ad35642b82f2c6a3) | texture_cache: Upload a stencil plane written through a buffer | [vjt](https://github.com/vjt) | No (conflicts with main) |
+| [#5800](https://github.com/shadps4-emu/shadPS4/pull/5800) | [`b2b16cefe`](https://github.com/shadps4-emu/shadPS4/pull/5800/commits/b2b16cefe287852399e66f6963e7af368024d2bf) | Make pthread_attr_getaffinity_np return a more accurate cpu mask | [kalaposfos13](https://github.com/kalaposfos13) | Yes |
+| [#5801](https://github.com/shadps4-emu/shadPS4/pull/5801) | [`2d39da063`](https://github.com/shadps4-emu/shadPS4/pull/5801/commits/2d39da063d77685ca8bbb6a48b6d3cbd27663aa0) | texture_cache: Keep a meta clear when another image takes the surface | [vjt](https://github.com/vjt) | Yes |
+| [#5804](https://github.com/shadps4-emu/shadPS4/pull/5804) | [`dcdd7f313`](https://github.com/shadps4-emu/shadPS4/pull/5804/commits/dcdd7f3132aa70613accdc6575ad99c7e9d72325) | shader_recompiler: Read fragment LDS stores across the quad | [vjt](https://github.com/vjt) | Yes |
+| [#5805](https://github.com/shadps4-emu/shadPS4/pull/5805) | [`57feda4cc`](https://github.com/shadps4-emu/shadPS4/pull/5805/commits/57feda4cc175030f35fd9869c2b58822fb4f2326) | shader_recompiler: Accept a sample offset that is not a bitcast | [vjt](https://github.com/vjt) | Yes |
+| [#5815](https://github.com/shadps4-emu/shadPS4/pull/5815) | [`0796ca101`](https://github.com/shadps4-emu/shadPS4/pull/5815/commits/0796ca101ab92ba31ff0ac076d220ba161ffd6b2) | texture_cache: Leave the mip levels below min_lod and base_level out of a sampled image | [vjt](https://github.com/vjt) | Yes |
+| [#5816](https://github.com/shadps4-emu/shadPS4/pull/5816) | [`dec804065`](https://github.com/shadps4-emu/shadPS4/pull/5816/commits/dec8040655e73ac53f5a96bac8e1e69d4fd47949) | video_core: Do not track memory after the guest unmaps it | [vjt](https://github.com/vjt) | Yes |
+| [#5826](https://github.com/shadps4-emu/shadPS4/pull/5826) | [`bd0c73c63`](https://github.com/shadps4-emu/shadPS4/pull/5826/commits/bd0c73c6314f90241c76cc636dcf9e1a290ed9b8) | vk_rasterizer: Bind buffers past unmapped holes | [vjt](https://github.com/vjt) | No (conflicts with #5770) |
+| [#5830](https://github.com/shadps4-emu/shadPS4/pull/5830) | [`c83c9af32`](https://github.com/shadps4-emu/shadPS4/pull/5830/commits/c83c9af32b9527b2909c75db18b0bab4901adfb9) | dce gamma | [red-prig](https://github.com/red-prig) | Yes |
+| [#5843](https://github.com/shadps4-emu/shadPS4/pull/5843) | [`dafa5a37e`](https://github.com/shadps4-emu/shadPS4/pull/5843/commits/dafa5a37ea93aeaaaa927e7e24a4d3f4f585927a) | shader_recompiler: Don't compile tess constants read from guest memory | [vjt](https://github.com/vjt) | No (conflicts with #5738) |
+| [#5844](https://github.com/shadps4-emu/shadPS4/pull/5844) | [`8481217b2`](https://github.com/shadps4-emu/shadPS4/pull/5844/commits/8481217b2b1c0599c96363bdc820e2bc9fe31f78) | ime: Keep the keyboard separate from the controller | [Gih-pt](https://github.com/Gih-pt) | Yes |
+
+
+End of merge log. The original README.md follows.
+
+-----
+
 <!--
 SPDX-FileCopyrightText: 2026 shadPS4 Emulator Project
 SPDX-License-Identifier: GPL-2.0-or-later
